@@ -1,0 +1,78 @@
+🚀 Just Built: Team Fund Management System - Full-Stack Web Application
+
+Excited to share my latest project - a comprehensive fund management system with role-based access control!
+
+💡 WHAT IT DOES
+A secure platform where admins can manage team finances (add, topup, debit, delete transactions) while viewers have read-only access to track all transactions and balances.
+
+🛠️ TECH STACK
+
+Frontend:
+⚛️ React 18 + Vite
+🎨 Custom responsive CSS
+🔄 React Router v6
+🎯 Context API for state management
+
+Backend:
+🟢 Node.js + Express.js
+🔐 JWT Authentication
+🔒 bcrypt password hashing
+✅ express-validator
+🛡️ Helmet.js security
+
+Database:
+🐘 PostgreSQL 15
+🔗 Sequelize ORM
+🐳 Docker containerized
+
+✨ KEY FEATURES
+✅ Secure JWT-based authentication
+✅ Role-Based Access Control (Admin/Viewer)
+✅ Real-time balance tracking
+✅ Complete transaction CRUD operations
+✅ Advanced filtering & search
+✅ Transaction history with pagination
+✅ Fund statistics dashboard
+✅ User management system
+
+🔒 SECURITY HIGHLIGHTS
+- bcrypt password hashing (10 salt rounds)
+- Stateless JWT tokens
+- SQL injection prevention
+- Rate limiting on auth endpoints
+- Input validation & sanitization
+- CORS protection
+- Security headers with Helmet
+
+🏗️ ARCHITECTURE
+- RESTful API design
+- MVC pattern
+- Middleware-based processing
+- Database transactions for consistency
+- Protected routes with auth guards
+- Responsive mobile-first UI
+
+📊 DATABASE SCHEMA
+- Users (UUID, role-based)
+- Transactions (with foreign keys)
+- Fund Summary (balance tracking)
+- Automatic timestamps
+
+📈 WHAT I LEARNED
+✓ JWT authentication implementation
+✓ RBAC systems from scratch
+✓ PostgreSQL transaction management
+✓ Docker containerization
+✓ Secure API development
+✓ React Context API patterns
+✓ Error handling best practices
+
+💭 This project reinforced the importance of security-first development, clean architecture, and thoughtful UX design.
+
+Perfect for: Team expense tracking, department budgets, club funds, project monitoring
+
+Would love to hear your thoughts! What security practices do you prioritize in your projects?
+
+---
+
+#FullStackDevelopment #ReactJS #NodeJS #PostgreSQL #WebDevelopment #JavaScript #Docker #JWT #WebSecurity #API #SoftwareEngineering #BuildInPublic #TechStack #Programming #Coding
